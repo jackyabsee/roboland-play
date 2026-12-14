@@ -1,0 +1,1 @@
+function e(e){return e===`P4`||e===`P5`||e===`P6`?`senior`:`junior`}export{e as t};
